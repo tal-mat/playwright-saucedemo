@@ -1,0 +1,22 @@
+# Node.js dependencies
+node_modules/
+
+# Env files
+.env
+
+# Playwright artifacts (screenshots, videos, traces)
+test-artifacts/
+
+# TypeScript build output
+dist/
+out/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
